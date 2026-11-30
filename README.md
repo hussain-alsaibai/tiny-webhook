@@ -3,7 +3,8 @@
 > Production webhook handler in one file. Stdlib only · MIT · HMAC verification + idempotency + DLQ + retry.
 
 ```bash
-pip install tiny-webhook
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-webhook.git
 # or: copy tiny_webhook.py into your project
 ```
 
